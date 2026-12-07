@@ -1,0 +1,6 @@
+# Hardened example: key-only logins, PAM on.
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no
+PermitEmptyPasswords no
+UsePAM yes

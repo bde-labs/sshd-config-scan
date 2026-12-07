@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sshd-config-scan"
+version = "0.1.0"
+description = "Show which sshd_config values really win (first value wins, Include order), loosening Match blocks and risky authorized_keys options."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["openssh", "sshd", "sshd-config", "authorized-keys", "hardening", "security", "linter", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.scripts]
+sshd-config-scan = "sshd_config_scan.__main__:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/sshd-config-scan"
+Repository = "https://github.com/bde-labs/sshd-config-scan"
+Issues = "https://github.com/bde-labs/sshd-config-scan/issues"
+
+[tool.setuptools.packages.find]
+include = ["sshd_config_scan*"]

@@ -1,0 +1,3 @@
+PasswordAuthentication maybe
+PermitRootLogin no # trailing comment
+UsePAM yes

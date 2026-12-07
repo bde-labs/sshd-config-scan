@@ -1,0 +1,3 @@
+# Restricted backup key
+restrict,command="/usr/bin/backup",from="192.0.2.0/24" ssh-ed25519 AAAAexample1 backup@example
+ssh-ed25519 AAAAexample2 alice@example

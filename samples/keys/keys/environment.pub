@@ -1,0 +1,1 @@
+restrict,environment="MODE=test" ssh-ed25519 AAAAexample8 frank@example
