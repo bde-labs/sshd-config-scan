@@ -1,0 +1,1 @@
+cert-authority,principals="alice,bob" ssh-ed25519 AAAAexample6 ca@example

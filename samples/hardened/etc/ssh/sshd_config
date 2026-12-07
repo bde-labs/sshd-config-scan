@@ -1,0 +1,7 @@
+# Hardened example: key-only logins, PAM on.
+Include /etc/ssh/sshd_config.d/*.conf
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no
+PermitEmptyPasswords no
+UsePAM yes

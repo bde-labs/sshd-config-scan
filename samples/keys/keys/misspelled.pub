@@ -1,0 +1,1 @@
+no-port-forwardings,command="/usr/bin/backup" ssh-ed25519 AAAAexample3 bob@example

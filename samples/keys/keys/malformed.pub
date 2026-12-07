@@ -1,0 +1,2 @@
+restrict,expiry-time="2026-01-01",command ssh-ed25519 AAAAexample9 gina@example
+restrict,from="192.0.2.0/24 ssh-ed25519 AAAAexample10 hal@example

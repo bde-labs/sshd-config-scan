@@ -1,0 +1,8 @@
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+UsePAM yes
+PermitRootLogin no
+Match Address 192.0.2.0/24
+    PasswordAuthentication yes
+Match User backup
+    Include /etc/ssh/match.d/backup.conf
